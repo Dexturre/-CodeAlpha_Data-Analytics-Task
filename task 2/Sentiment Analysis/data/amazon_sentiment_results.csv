@@ -1,0 +1,6 @@
+sentiment,confidence,compound,vader_positive,vader_negative,vader_neutral,textblob_polarity,textblob_subjectivity
+positive,0.80958,0.80958,0.632,0.0,0.368,0.6875,0.75
+negative,0.74667,-0.74667,0.0,0.635,0.365,-1.0,1.0
+positive,0.06417142857142859,0.06417142857142859,0.309,0.367,0.325,0.4285714285714286,0.5357142857142857
+positive,0.74583,0.74583,0.457,0.0,0.543,1.0,0.3
+negative,0.45369,-0.45369,0.0,0.383,0.617,-0.4,0.6
